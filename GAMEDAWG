@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Game Hub</title>
+  <link id="favicon" rel="icon" href="https://gstatic.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Game Hub</h1>
+    <input type="text" id="search" placeholder="Search games...">
+    <div class="tools">
+      <button onclick="openBlank()">about:blank Cloak</button>
+      <button onclick="cloakTab()">Disguise as Drive</button>
+    </div>
+  </header>
+
+  <main id="game-grid"></main>
+
+  <div id="player" class="hidden">
+    <div class="player-bar">
+      <button onclick="closeGame()">← Back</button>
+      <button onclick="goFullscreen()">Fullscreen</button>
+    </div>
+    <iframe id="game-frame" src=""></iframe>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
